@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valhalla</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = {
+        corePlugins: {
+          preflight: false,
+        },
+        theme: {
+          extend: {
+            colors: {
+              bg: "#0D121C",
+              surface: "#1C2333",
+              footer: "#1E293B",
+              accent: "#D6F98A",
+              text: "#FFFFFF",
+              muted: "#8A93A6",
+              "on-accent": "#0D121C",
+              error: "#FF6B6B",
+            },
+            borderRadius: {
+              pill: "999px",
+              card: "24px",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="m-0 bg-bg font-sans text-text">
+    <header id="home" class="bg-accent/10">
+      <div
+        class="mx-auto flex wax-w-5xl flex-wrap items-center justify-between px-6 py-6"
+      >
+        <a href="#home" class="text-xl font-bold text-text no-underline"
+          >Valhalla</a
+        >
+
+        <nav class="mt-4 w-full md:mt-0 md:w-auto">
+          <ul class="m-0 flex list-none flex-wrap gap-x-5 gap-y-3 p-0 md:gap-6">
+            <li>
+              <a
+                href="#home"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Nosotros</a
+              >
+            </li>
+            <li>
+              <a
+                href="#services"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Servicios</a
+              >
+            </li>
+            <li>
+              <a
+                href="#faq"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Preguntas</a
+              >
+            </li>
+            <li>
+              <a
+                href="#testimonials"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Testimonios</a
+              >
+            </li>
+            <li>
+              <a
+                href="#pricing"
+                class="text-sm text-text no-underline hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:text-xs"
+                >Precios</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    
+  </body>
+</html>
