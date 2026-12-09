@@ -359,6 +359,91 @@
           </form>
         </div>
       </section>
+            
+    <section id="testimonials" class="bg-gradient-to-b from-bg via-accent/5 to-bg py-20">
+      <div class="relative mx-auto max-w-5xl overflow-hidden px-6">
+        <div class="pr-28">
+          <p class="m-0 inline-block rounded-pill bg-accent/15 px-3 py-1 text-xs font-medium text-accent">Testimonios</p>
+          <h2 class="mb-0 mt-4 text-3xl font-semibold leading-tight md:text-4xl">Lo que dicen nuestros clientes</h2>
+        </div>
+
+        <div class="group mt-10 flex gap-6">
+          <input type="radio" name="testimonial" id="t1" class="peer/t1 sr-only" checked>
+          <input type="radio" name="testimonial" id="t2" class="peer/t2 sr-only">
+          <input type="radio" name="testimonial" id="t3" class="peer/t3 sr-only">
+
+          <div class="absolute right-6 top-10 hidden gap-3 peer-checked/t1:flex">
+            <label for="t3" class="peer flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface text-muted hover:bg-accent hover:text-on-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span class="sr-only">Testimonio anterior</span>
+            </label>
+            <label for="t2" class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-accent text-on-accent peer-hover:bg-surface peer-hover:text-muted">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span class="sr-only">Testimonio siguiente</span>
+            </label>
+          </div>
+          <div class="absolute right-6 top-10 hidden gap-3 peer-checked/t2:flex">
+            <label for="t1" class="peer flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface text-muted hover:bg-accent hover:text-on-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span class="sr-only">Testimonio anterior</span>
+            </label>
+            <label for="t3" class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-accent text-on-accent peer-hover:bg-surface peer-hover:text-muted">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span class="sr-only">Testimonio siguiente</span>
+            </label>
+          </div>
+          <div class="absolute right-6 top-10 hidden gap-3 peer-checked/t3:flex">
+            <label for="t2" class="peer flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface text-muted hover:bg-accent hover:text-on-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span class="sr-only">Testimonio anterior</span>
+            </label>
+            <label for="t1" class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-accent text-on-accent peer-hover:bg-surface peer-hover:text-muted">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span class="sr-only">Testimonio siguiente</span>
+            </label>
+          </div>
+
+          <article id="testimonial-1" class="box-border w-72 shrink-0 rounded-card bg-surface p-6 text-text transition-transform duration-500 peer-checked/t2:-translate-x-[312px] peer-checked/t3:-translate-x-[624px] sm:peer-checked/t2:-translate-x-[408px] sm:peer-checked/t3:-translate-x-[816px] peer-checked/t1:bg-accent peer-checked/t1:text-on-accent group-has-[article:hover]:bg-surface group-has-[article:hover]:text-text hover:!bg-accent hover:!text-on-accent sm:w-96">
+            <div class="flex items-center gap-4">
+              <img src="assets/img/avatar-1.jpg" alt="Foto de Amelia Ortiz" class="block h-14 w-14 rounded-full object-cover">
+              <div>
+                <h3 class="m-0 text-base font-semibold">Amelia Ortiz</h3>
+                <p class="m-0 text-sm opacity-70">Gerente general</p>
+              </div>
+            </div>
+            <blockquote class="m-0 mt-5">
+              <p class="m-0 text-sm leading-relaxed opacity-80">"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
+            </blockquote>
+          </article>
+
+          <article id="testimonial-2" class="box-border w-72 shrink-0 rounded-card bg-surface p-6 text-text transition-transform duration-500 peer-checked/t2:-translate-x-[312px] peer-checked/t3:-translate-x-[624px] sm:peer-checked/t2:-translate-x-[408px] sm:peer-checked/t3:-translate-x-[816px] peer-checked/t2:bg-accent peer-checked/t2:text-on-accent group-has-[article:hover]:bg-surface group-has-[article:hover]:text-text hover:!bg-accent hover:!text-on-accent sm:w-96">
+            <div class="flex items-center gap-4">
+              <img src="assets/img/avatar-2.jpg" alt="Foto de Jacobo Restrepo" class="block h-14 w-14 rounded-full object-cover">
+              <div>
+                <h3 class="m-0 text-base font-semibold">Jacobo Restrepo</h3>
+                <p class="m-0 text-sm opacity-70">CTO</p>
+              </div>
+            </div>
+            <blockquote class="m-0 mt-5">
+              <p class="m-0 text-sm leading-relaxed opacity-80">"Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."</p>
+            </blockquote>
+          </article>
+
+          <article id="testimonial-3" class="box-border w-72 shrink-0 rounded-card bg-surface p-6 text-text transition-transform duration-500 peer-checked/t2:-translate-x-[312px] peer-checked/t3:-translate-x-[624px] sm:peer-checked/t2:-translate-x-[408px] sm:peer-checked/t3:-translate-x-[816px] peer-checked/t3:bg-accent peer-checked/t3:text-on-accent group-has-[article:hover]:bg-surface group-has-[article:hover]:text-text hover:!bg-accent hover:!text-on-accent sm:w-96">
+            <div class="flex items-center gap-4">
+              <img src="assets/img/avatar-3.jpg" alt="Foto de Mariana Quintero" class="block h-14 w-14 rounded-full object-cover">
+              <div>
+                <h3 class="m-0 text-base font-semibold">Mariana Quintero</h3>
+                <p class="m-0 text-sm opacity-70">Líder de producto</p>
+              </div>
+            </div>
+            <blockquote class="m-0 mt-5">
+              <p class="m-0 text-sm leading-relaxed opacity-80">"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."</p>
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
     </main>
   </body>
 </html>
